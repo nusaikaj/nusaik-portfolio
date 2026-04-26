@@ -23,7 +23,8 @@ import ContactForm from "./components/ContactForm";
 const profile = {
   name: "Nusaik Ahamath",
   role: "Data Science Undergraduate",
-  tagline: "I build dark, smart, and modern digital experiences with data, code, and creativity.",
+  tagline:
+    "I build dark, smart, and modern digital experiences with data, code, and creativity.",
   intro:
     "I am a data science undergraduate from Sri Lanka who enjoys creating machine learning projects, dashboards, intelligent applications, and polished user experiences. My focus is turning ideas into practical systems that look modern and feel alive.",
   email: "nusaikahamathstr@gmail.com",
@@ -32,14 +33,13 @@ const profile = {
   github: "https://github.com/nusaikaj",
   kaggle: "https://www.kaggle.com/nusaikahamath",
   linkedin: "https://www.linkedin.com/in/nusaik-ahamath",
-  resumePath: "Data Engineer intern nusaik.pdf",
+  resumePath: "/Data Engineer intern nusaik.pdf",
 };
 
 const stats = [
   { label: "Projects Built", value: "10+" },
   { label: "Core Skills", value: "12+" },
   { label: "Certifications", value: "04+" },
-  
 ];
 
 const skills = [
@@ -66,8 +66,8 @@ const projects = [
     category: "Machine Learning",
     title: "Ai_Voice-controller",
     description:
-      "SARA is a Hybrid AI Assistant that supports both voice commands and text input. It can interact with the operating system, open applications and folders, browse the web, answer general questions, and provide intelligent responses using speech recognition and text-to-speech..",
-    tech: ["Python", "Machine Learning",],
+      "SARA is a Hybrid AI Assistant that supports both voice commands and text input. It can interact with the operating system, open applications and folders, browse the web, answer general questions, and provide intelligent responses using speech recognition and text-to-speech.",
+    tech: ["Python", "Machine Learning"],
     live: "https://example.com",
     code: "https://github.com/nusaikaj/ai_hybrid_voice-assistant.git",
   },
@@ -84,34 +84,43 @@ const projects = [
     category: "Full Stack",
     title: "Movie Recommendation-System",
     description:
-      "This project aims to build a smart recommendation system that analyzes user ratings and feedback to suggest relevant movies. It uses data science techniques such as data preprocessing, similarity measures, and machine learning models to improve recommendation accuracy..",
-    tech: ["Python", "pandas", "scikit-Learn",],
+      "This project aims to build a smart recommendation system that analyzes user ratings and feedback to suggest relevant movies. It uses data science techniques such as data preprocessing, similarity measures, and machine learning models to improve recommendation accuracy.",
+    tech: ["Python", "Pandas", "Scikit-learn"],
     live: "https://example.com",
     code: "https://github.com/nusaikaj/movie_recomender_sysytem.git",
   },
 ];
 
 const certificates = [
-  "Web Development – University of Moratuwa",
-  "Data Engineer on AWS – AWS ",
-  "AI / ML Engineering – SLIIT",
-  "Dynamics of Information Security Management System – Alison",
+  {
+    title: "Web Development – University of Moratuwa",
+    link: "https://drive.google.com/drive/folders/1p8hlOGIFtDowG-6pyk9PlI22JbpM-n7P?usp=drive_link",
+  },
+  {
+    title: "Data Engineer on AWS – AWS",
+    link: "https://drive.google.com/drive/folders/1cgDjeyRRfOt-WIu_NR5Ho-Lw1Jl8NxGF?usp=drive_link",
+  },
+  {
+    title: "AI / ML Engineering – SLIIT",
+    link: "https://drive.google.com/drive/folders/18xZzlPS82Hsuar6FoJA9hvDXDjYWnE0G?usp=sharing",
+  },
+  {
+    title: "Dynamics of Information Security Management System – Alison",
+    link: "https://drive.google.com/file/d/1jxTahXNr5ENkW_eeuwWf6uyD2YX7hEnn/view?usp=drive_link",
+  },
 ];
 
 const journey = [
   {
-    title: "Srilanka Technology Campus",
-    subtitle: "Bsc(Hons)Data Science",
-    description:
-        "3.4 GPA -until this semester",  
-  } , 
-  {
-    title: "Sammanthurai Muslim Maha Vidyalayam(N.S)",
-    subtitle: "G.C.E A/L in Technology Stream",
-  
-    
+    title: "Sri Lanka Technology Campus",
+    subtitle: "BSc (Hons) Data Science",
+    description: "3.4 GPA - until this semester",
   },
-  
+  {
+    title: "Sammanthurai Muslim Maha Vidyalayam (N.S)",
+    subtitle: "G.C.E A/L in Technology Stream",
+    description: "",
+  },
 ];
 
 function FadeIn({ children, delay = 0 }) {
@@ -131,6 +140,7 @@ export default function App() {
   return (
     <div className="app-shell">
       <div className="site-noise" />
+
       <header className="topbar">
         <a className="brand" href="#home">
           <span className="brand-dot" />
@@ -153,7 +163,6 @@ export default function App() {
       <main>
         <section id="home" className="hero-section">
           <Scene3D />
-
           <div className="hero-overlay" />
 
           <div className="hero-grid container">
@@ -219,15 +228,33 @@ export default function App() {
                 </div>
 
                 <div className="social-row">
-                  <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub">
+                  <a
+                    href={profile.github}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="GitHub"
+                  >
                     <Github size={18} />
                   </a>
-                  <a href={profile.kaggle} target="_blank" rel="noreferrer" aria-label="kaggle">
-                    <span className="social-text-icon"> K</span>
+
+                  <a
+                    href={profile.kaggle}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="Kaggle"
+                  >
+                    <span className="social-text-icon">K</span>
                   </a>
-                  <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
+
+                  <a
+                    href={profile.linkedin}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="LinkedIn"
+                  >
                     <Linkedin size={18} />
                   </a>
+
                   <a href={`mailto:${profile.email}`} aria-label="Email">
                     <Mail size={18} />
                   </a>
@@ -252,8 +279,8 @@ export default function App() {
                 </div>
                 <h3>Data Science Mindset</h3>
                 <p>
-                  I like solving problems through data cleaning, exploration, pattern finding,
-                  modeling, and visual communication.
+                  I like solving problems through data cleaning, exploration,
+                  pattern finding, modeling, and visual communication.
                 </p>
               </article>
             </FadeIn>
@@ -265,8 +292,8 @@ export default function App() {
                 </div>
                 <h3>Project Oriented</h3>
                 <p>
-                  I build projects that strengthen both technical skill and portfolio value for
-                  internships and real-world opportunities.
+                  I build projects that strengthen both technical skill and
+                  portfolio value for internships and real-world opportunities.
                 </p>
               </article>
             </FadeIn>
@@ -278,8 +305,8 @@ export default function App() {
                 </div>
                 <h3>Continuous Learner</h3>
                 <p>
-                  I actively learn new tools, improve problem-solving ability, and grow through
-                  building, testing, and refining ideas.
+                  I actively learn new tools, improve problem-solving ability,
+                  and grow through building, testing, and refining ideas.
                 </p>
               </article>
             </FadeIn>
@@ -315,7 +342,7 @@ export default function App() {
                   <div>
                     <h3>{item.title}</h3>
                     <p className="timeline-subtitle">{item.subtitle}</p>
-                    <p>{item.description}</p>
+                    {item.description ? <p>{item.description}</p> : null}
                   </div>
                 </article>
               </FadeIn>
@@ -332,7 +359,11 @@ export default function App() {
 
           <div className="projects-grid">
             {projects.map((project, index) => (
-              <ProjectCard key={project.title} project={project} index={index} />
+              <ProjectCard
+                key={project.title}
+                project={project}
+                index={index}
+              />
             ))}
           </div>
         </section>
@@ -341,18 +372,27 @@ export default function App() {
           <SectionTitle
             eyebrow="Certificates"
             title="Courses and credentials that support my learning journey"
-            description="These can be linked to certificates if you want later."
+            description="Click any certificate to view it."
           />
 
           <div className="certificate-grid">
             {certificates.map((item, index) => (
-              <FadeIn key={item} delay={index * 0.06}>
-                <article className="glass-card certificate-card">
+              <FadeIn key={item.title} delay={index * 0.06}>
+                <a
+                  href={item.link}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="glass-card certificate-card"
+                >
                   <div className="icon-badge">
                     <Award size={18} />
                   </div>
-                  <p>{item}</p>
-                </article>
+
+                  <div>
+                    <p>{item.title}</p>
+                    <small>View Certificate</small>
+                  </div>
+                </a>
               </FadeIn>
             ))}
           </div>
